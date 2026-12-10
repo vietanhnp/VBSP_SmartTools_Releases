@@ -2,7 +2,7 @@
   "config_version": 2026121017,
   "app_release": {
     "version": "3.2.5",
-    "sha256": "3733460765D5F3BA2FD19DC40FB3ED83C3756856D1C94E046C1AEE38482B3287",
+    "sha256": "46A0AA0D11F20F28B6F01D5C39A4B361684A0221467E4BB308EF9036CC80CAE8",
     "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.5/VBSP_SmartTools.exe",
     "notes": "VBSP SmartTools v3.2.5: Bao trang thai Internet Co/Khong, cap nhat phau thuat dung dong HOSTS bao toan phan mem rieng, sua triet de loi quay vong SmartCare va chuan hoa du 34/34 Chi nhanh moi."
   },
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "c4edc6bbef76623904d9b09e132c185c4be47e04622ab6be220043fc360b165cbe72332602a0cbc00e9b7708a38f5ae3c75e2c83ca737a3ec957aef73dc75204"
+  "signature": "0509d12e6231fad62c8b2a04e6c6b8159cb37ca61ee2a33c1517c579ed3f5127bf01e4c6f067b4c2e7ee426dc09ca0e85761e8de522e905e40e1a602c0df8007"
 }
