@@ -3,7 +3,7 @@
 **Trung Tâm Quản Trị, Chuẩn Hóa & Tối Ưu Máy Trạm Dành Cho Cán Bộ VBSP**
 
 > **Tác giả:** Nguyễn Việt Anh — Phòng CNTT, VBSP TP Huế  
-> **Phiên bản:** v3.2.4 | **Ngày cập nhật:** 10/12/2026  
+> **Phiên bản:** v3.2.5 | **Ngày cập nhật:** 10/12/2026  
 > **Liên hệ hỗ trợ:** 0905.103.637
 
 ---
@@ -201,4 +201,4 @@ Toàn bộ công cụ chăm sóc máy tính, dọn rác, kiểm tra phần cứn
   Không. Mặc định ô *"Di chuyển file cũ"* đã được tích sẵn để tự động dời dữ liệu cũ sang ổ mới an toàn (bỏ qua các tệp đang mở khóa).
 
 ---
-*VBSP SmartTools v3.2.4 — Cập nhật ngày 10/12/2026 — © 2026 Copyright by Việt Anh Nguyễn · VBSP Huế.*
+*VBSP SmartTools v3.2.5 — Cập nhật ngày 10/12/2026 — © 2026 Copyright by Việt Anh Nguyễn · VBSP Huế.*

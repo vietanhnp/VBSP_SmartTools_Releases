@@ -1,3 +1,17 @@
+## Phiên bản v3.2.5 - Ngày 10/12/2026
+### Báo Trạng Thái Internet (Có/Không), Cập Nhật Đúng Dòng HOSTS Bảo Toàn Phần Mềm Riêng, Tăng Tốc SmartCare & Chuẩn 34 Chi Nhánh Mới
+
+1. **Hiển thị trạng thái `Internet: Có / Không` ngay trên dòng LAN:**
+   * Tự động kiểm tra nhanh kết nối Internet khi mở ứng dụng giúp nhận biết ngay máy đang có Internet hay chỉ chạy mạng nội bộ cơ quan.
+2. **Cập nhật thông minh đúng dòng HOSTS theo từng Shortcut:**
+   * Khi chọn tạo phím tắt nào, ứng dụng chỉ cập nhật đúng dòng địa chỉ của phần mềm đó trong file `hosts`, **tuyệt đối không làm thay đổi hay ảnh hưởng các cấu hình phần mềm riêng** của từng chi nhánh.
+3. **Sửa triệt để lỗi SmartCare tải chậm khi mở:**
+   * Mở tab **SmartCare** giờ đây hiển thị đầy đủ 8 nhóm tức thì trong tích tắc, không còn tình trạng chờ quay vòng.
+4. **Hoàn thiện đủ 34/34 tên Chi nhánh theo 34 tỉnh/thành phố mới:**
+   * Cập nhật chuẩn xác `CN Quảng Trị`, `CN Gia Lai`, `CN Đồng Nai` (cùng `CN Lào Cai`, `CN An Giang`) khớp đủ 34/34 đơn vị toàn quốc.
+
+---
+
 ## Phiên bản v3.2.4 - Ngày 10/12/2026
 ### Kích Hoạt Tự Động Cập Nhật Qua GitHub, Tối Ưu Shortcuts Desktop, Chọn 34 Chi Nhánh Gọn & Cửa Sổ Giới Thiệu Mới
 

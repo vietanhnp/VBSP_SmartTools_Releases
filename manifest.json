@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121016,
+  "config_version": 2026121017,
   "app_release": {
-    "version": "3.2.4",
+    "version": "3.2.5",
     "sha256": "3733460765D5F3BA2FD19DC40FB3ED83C3756856D1C94E046C1AEE38482B3287",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.4/VBSP_SmartTools.exe",
-    "notes": "VBSP SmartTools v3.2.4: Kich hoat Auto-Update Ed25519, About 3 cot, 34 Chi nhanh gon khong cuon, Shortcuts Desktop & Auditor sap xep thong minh."
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.5/VBSP_SmartTools.exe",
+    "notes": "VBSP SmartTools v3.2.5: Bao trang thai Internet Co/Khong, cap nhat phau thuat dung dong HOSTS bao toan phan mem rieng, sua triet de loi quay vong SmartCare va chuan hoa du 34/34 Chi nhanh moi."
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "7a78a019b0e70a9f54ad8d1cb2ff921fcdc065bf40ed7ddbe866beb8dffe9d7912e905c725fd966db2cdfd320c84491e1b10320792c67a372a55748a2fbcbd0a"
+  "signature": "c4edc6bbef76623904d9b09e132c185c4be47e04622ab6be220043fc360b165cbe72332602a0cbc00e9b7708a38f5ae3c75e2c83ca737a3ec957aef73dc75204"
 }
