@@ -1,0 +1,16 @@
+{
+  "config_version": 2026121016,
+  "app_release": {
+    "version": "3.2.4",
+    "sha256": "3733460765D5F3BA2FD19DC40FB3ED83C3756856D1C94E046C1AEE38482B3287",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.4/VBSP_SmartTools.exe",
+    "notes": "VBSP SmartTools v3.2.4: Kich hoat Auto-Update Ed25519, About 3 cot, 34 Chi nhanh gon khong cuon, Shortcuts Desktop & Auditor sap xep thong minh."
+  },
+  "policy": {
+    "max_reset_single_per_month": 6,
+    "branch_overrides": {},
+    "recommended_expiry": "2027-06-30",
+    "otp_bonus_credits": 0
+  },
+  "signature": "7a78a019b0e70a9f54ad8d1cb2ff921fcdc065bf40ed7ddbe866beb8dffe9d7912e905c725fd966db2cdfd320c84491e1b10320792c67a372a55748a2fbcbd0a"
+}
