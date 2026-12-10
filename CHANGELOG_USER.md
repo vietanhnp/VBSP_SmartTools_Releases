@@ -1,3 +1,11 @@
+## Phiên bản v3.2.6 - Ngày 10/12/2026
+### Tự Động Đóng Bản Cũ & Khởi Động Lại Bản Mới Hoàn Toàn Tự Động Khi Cập Nhật
+
+1. **Cập nhật 1 chạm hoàn toàn tự động:**
+   * Khi nhấn **"Cập nhật & Khởi động lại"**, ứng dụng sẽ tự tải phiên bản mới, kiểm tra an toàn, **tự động đóng phiên bản cũ**, thay thế tệp và tự mở lại ngay phiên bản mới nhất — người dùng không cần phải tự đóng thủ công bản cũ nữa.
+
+---
+
 ## Phiên bản v3.2.5 - Ngày 10/12/2026
 ### Báo Trạng Thái Internet (Có/Không), Cập Nhật Đúng Dòng HOSTS Bảo Toàn Phần Mềm Riêng, Tăng Tốc SmartCare & Chuẩn 34 Chi Nhánh Mới
 
