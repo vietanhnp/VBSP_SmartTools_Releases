@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121114,
+  "config_version": 2026121116,
   "app_release": {
-    "version": "3.3.2",
-    "sha256": "1413A7317996E2A1FCE74F58CA04F56787031400D1C95E46253F6889D54911E0",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.2/VBSP_SmartTools.exe",
-    "notes": "Tích hợp sẵn gói Extension eOffice đã ký số chính thức Mozilla cho Firefox\nBấm Cài Firefox để cài đặt tự động vĩnh viễn 1-Click 100% Offline, không bị mất khi đóng trình duyệt\nGiữ nguyên tùy chọn cài đặt riêng lẻ cho từng trình duyệt Edge, Chrome và Firefox"
+    "version": "3.3.3",
+    "sha256": "734260BF6D472FF7A8C3D2146EB61302BBB03177DF35CED040A222D3C21FEF3B",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.3/VBSP_SmartTools.exe",
+    "notes": "Tự động làm gọn file HOSTS, xóa dòng trống thừa (mỗi phân đoạn chỉ cách 1 dòng trắng)\nChuẩn hóa 2 dòng # VBSP_HUE_AUTO cho Hue Webapp (trong LAN/WAN tự bật IP nội bộ, ngoài Internet tự gỡ dùng DNS công cộng)\nBổ sung lịch tự kiểm tra dự phòng mỗi 10 phút cho tác vụ chuyển mạng Hue Webapp"
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "0eb7ec96c128a917c41c6c7035639d192d219ba7afb753e40b173c8a1547652b41c0a2e57f7ee6e9e804a3482a332ba38b12bcdbbaf2aa296cc9e6f360ab4f02"
+  "signature": "f5887378d7663d0122ddb60619e3c8938b637df1d7afe930a72af1ec58cd9adedd9c7e5dc070f5979cb3097726716046ae1b3a6df6008839566f52222fc1e405"
 }

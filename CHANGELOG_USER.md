@@ -1,3 +1,13 @@
+## Phiên bản v3.3.3 - Ngày 11/12/2026
+### Tối Ưu File HOSTS Gọn Đẹp & Nâng Cấp Tự Động Chuyển Mạng Hue Webapp
+
+1. **Làm gọn file HOSTS tự động:**
+   * Tự động loại bỏ các dòng trống thừa trong file HOSTS, mỗi phân đoạn chỉ cách nhau đúng 1 dòng trắng gọn gàng.
+2. **Nâng cấp tự động chuyển mạng cho Hue Webapp (TP Huế):**
+   * Chuyển sang định dạng gọn 2 dòng (`# VBSP_HUE_AUTO`), tự động bật IP nội bộ khi ở trong cơ quan (LAN/WAN) và tự động gỡ khi ra ngoài Internet (Wi-Fi nhà/4G), đồng thời tự kiểm tra dự phòng mỗi 10 phút.
+
+---
+
 ## Phiên bản v3.3.2 - Ngày 11/12/2026
 ### Cài Đặt Vĩnh Viễn 1-Click Extension eOffice Cho Mozilla Firefox (Đã Ký Số Mozilla)
 
