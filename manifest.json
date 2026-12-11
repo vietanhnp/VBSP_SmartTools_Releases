@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121110,
+  "config_version": 2026121112,
   "app_release": {
-    "version": "3.2.9",
-    "sha256": "F511EB18E7149BCDE5172C8EAD71296D9B412EA2CC26F986B2ADE717693A9A74",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.9/VBSP_SmartTools.exe",
-    "notes": "Tự đồng bộ Changelog & HDSD trên mọi máy (Offline & Online)\nHiển thị loại đơn vị POS (Hội sở / PGD / Ngoại mạng) tại thanh bên trái\nNâng cấp ghi chú cập nhật tiếng Việt có dấu & Tooltip ngắt ý từng dòng"
+    "version": "3.3.0",
+    "sha256": "FA4F33C7718004E3E8EA59CC591F543F76E107295EBD8618F1A47D354125F1D2",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.0/VBSP_SmartTools.exe",
+    "notes": "Ra mắt mục Tiện ích Mở rộng (sau Hỗ trợ Offline) cài đặt 1-Click\nWord Thể thức QĐ 4888 tự cài chứng chỉ tin cậy và dọn bản cũ trùng lặp\nExcel Tiện ích VBSP chuẩn mới sửa triệt để lỗi dấu ? trong hộp thoại\nExtension lọc văn bản eOffice nâng cấp két bảo mật Mã PIN AES-256"
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "fe12565ac6a62a875cd34a9332621d7bc5e46520769a75a6424b3875509f290cf2ae86f05178d465f58746cc4edc930805783221ccc8a63f3cc09d478f30d60f"
+  "signature": "23ef7d921d160f2290191f109361929be964faf858e077e6d9b921d87bfab18102d91d5260ffd91a31097845cfba268aea205af6b430952dddd2c4279386c90c"
 }

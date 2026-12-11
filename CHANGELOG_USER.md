@@ -1,3 +1,18 @@
+## Phiên bản v3.3.0 - Ngày 11/12/2026
+### Ra Mắt Phân Hệ Mới "Tiện Ích Mở Rộng" (Word QĐ 4888, Excel VBSP & Extension Lọc Văn Bản eOffice)
+
+1. **Thêm mục "Tiện ích Mở rộng" ngay trên thanh menu bên trái (sau Hỗ trợ Offline):**
+   * Cho phép quét trạng thái, cài đặt trọn bộ 1-Click, nâng cấp hoặc gỡ bỏ 3 tiện ích văn phòng thiết yếu ngay trong VBSP SmartTools.
+2. **Word — Tiện ích Thể thức QĐ 4888 (`VBSP_TheThucAddIn`):**
+   * Tự động cài đặt chứng chỉ tin cậy và kích hoạt thanh công cụ **"Tiện ích VBSP"** trong Word (rà soát thể thức QĐ 4888, chính tả, đọc tiền, CCCD 12 số, chèn địa danh & ngày), đồng thời tự dọn add-in cũ bị trùng lặp.
+3. **Excel — Tiện ích VBSP Pro (`VBSP_ExcelAddIn.xlam`):**
+   * Hợp nhất đầy đủ hàm đọc tiền (`=VND`, `=DocSo`), bù số 0 CCCD/SĐT, tách Họ tên, đọc ngày, bỏ dấu, chuyển mã TCVN3/VNI và căn trang in A4 (`Ctrl+Shift+P`).
+   * **Khắc phục triệt để lỗi hiển thị dấu `?`** trong hộp thoại hướng dẫn tiếng Việt và tự động thay thế các bản cũ.
+4. **Trình duyệt Chrome / Edge — Lọc Văn bản eOffice & Trợ lý (`VBSP_eOfficeExtension`):**
+   * Lọc nhanh văn bản `eoffice.vbsp.vn` theo 10 Phòng/Tổ và Họ tên, chặn quảng cáo (tự miễn trừ trang nội bộ), phím tắt VBSP mới nhất và **bảo vệ két điền nhanh tài khoản bằng Mã PIN mã hóa an toàn**.
+
+---
+
 ## Phiên bản v3.2.9 - Ngày 11/12/2026
 ### Hiển Thị Ghi Chú Cập Nhật Ngắn Gọn Có Dấu & Tooltip Đầy Đủ Theo Từng Ý
 
