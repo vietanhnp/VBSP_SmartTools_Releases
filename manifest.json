@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121018,
+  "config_version": 2026121109,
   "app_release": {
-    "version": "3.2.6",
-    "sha256": "EFC6C206C4EF9E591F31CF1B735F8694706EC1B1B335135E69C11ADB82AE9BCE",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.6/VBSP_SmartTools.exe",
-    "notes": "VBSP SmartTools v3.2.6: Tu dong dong ban cu, trao tep va khoi dong lai ban moi 100% khong can nguoi dung dong thu cong."
+    "version": "3.2.7",
+    "sha256": "B423FBF6A9F61C7BB64267C27D737457B621F430B1D69972DA515AA5798E7588",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.7/VBSP_SmartTools.exe",
+    "notes": "VBSP SmartTools v3.2.7: Bo sung lai shortcut HTQLVH (BDAInfo) dieu chuyen von, gon mo ta QTVHUD/eOffice va go bo QLHC (Phong GD)."
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "f45c143d83271e69010f1382f82d33f22a1c68c47f664de7f49556feae370689e9aceb8ab5356ba70d8c0e3ceda4674a108f2c455c86db10db27290ac1fd6f03"
+  "signature": "966c01baac0b59fb0b1de41bf7534ef1127a5b853c1bedf9ce6b4039bb610df76f0430587464de85c2b71803ca305cb48e8a992040f70dadd7a6b57d3ffdb20b"
 }

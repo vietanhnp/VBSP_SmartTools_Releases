@@ -1,3 +1,13 @@
+## Phiên bản v3.2.7 - Ngày 11/12/2026
+### Bổ Sung Lại Shortcut HTQLVH (BDAInfo) & Tinh Gọn Danh Sách Shortcuts
+
+1. **Bổ sung lại phím tắt `HTQLVH (BDAInfo)`:**
+   * Thêm lại phím tắt **HTQLVH (BDAInfo)** trong nhóm *Quản lý & Vận hành* để phục vụ nghiệp vụ điều chuyển vốn.
+2. **Tinh gọn tên & mô tả phím tắt:**
+   * Rút gọn tên **eOffice** (*Văn phòng điện tử*), gọn mô tả **QTVHUD** (*Quản trị vận hành HUD*), và loại bỏ phím tắt **QLHC (Phòng GD)** đã ngừng hoạt động.
+
+---
+
 ## Phiên bản v3.2.6 - Ngày 10/12/2026
 ### Tự Động Đóng Bản Cũ & Khởi Động Lại Bản Mới Hoàn Toàn Tự Động Khi Cập Nhật
 
