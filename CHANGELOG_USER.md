@@ -1,3 +1,13 @@
+## Phiên bản v3.2.8 - Ngày 11/12/2026
+### Tự Động Tạo Sẵn HDSD & Nhật Ký Cập Nhật Trên Mọi Máy Trạm + Hiển Thị Phân Loại POS (Hội sở / PGD / Ngoại mạng)
+
+1. **Tự động khởi tạo sẵn Hướng dẫn Sử dụng & Lịch sử thay đổi trên mọi máy:**
+   * Chỉ cần mang duy nhất 1 tệp `VBSP_SmartTools.exe` sang bất kỳ máy tính hay chi nhánh nào, ứng dụng tự tạo thư mục `BAK` và `Log`, tự sinh sẵn `HUONG_DAN_SU_DUNG.md` và `CHANGELOG_USER.md` ngay trong `Log` (hoạt động cả khi không có Internet, và tự cập nhật bản mới từ GitHub khi có mạng).
+2. **Hiển thị tự động loại điểm giao dịch `POS` ngay trên thanh thông tin bên trái:**
+   * Tự nhận diện theo dải IP mạng nội bộ và hiển thị gọn 1 dòng ngay dưới dòng LAN: **`Hội sở`** (dải chi nhánh `10.<CN>.0.x`), **`PGD`** (dải phòng giao dịch `10.<CN>.20x.y`), hoặc **`Ngoại mạng`** (khi dùng Wi-Fi/4G ngoài cơ quan).
+
+---
+
 ## Phiên bản v3.2.7 - Ngày 11/12/2026
 ### Bổ Sung Lại Shortcut HTQLVH (BDAInfo) & Tinh Gọn Danh Sách Shortcuts
 
