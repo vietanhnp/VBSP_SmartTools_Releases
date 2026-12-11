@@ -1,3 +1,12 @@
+## Phiên bản v3.3.2 - Ngày 11/12/2026
+### Cài Đặt Vĩnh Viễn 1-Click Extension eOffice Cho Mozilla Firefox (Đã Ký Số Mozilla)
+
+1. **Cài đặt vĩnh viễn cho Firefox chỉ với 1 lần bấm:**
+   * Gói tiện ích lọc văn bản eOffice cho Firefox đã được ký số chính thức bởi Mozilla và tích hợp sẵn bên trong ứng dụng.
+   * Người dùng chỉ cần bấm **`Cài Firefox`** trong mục **Tiện ích Mở rộng** rồi khởi động lại Firefox là sử dụng vĩnh viễn 100% Offline, không bị mất khi tắt trình duyệt.
+
+---
+
 ## Phiên bản v3.3.1 - Ngày 11/12/2026
 ### Hỗ Trợ Cài Đặt Riêng Lẻ Extension eOffice Cho Từng Trình Duyệt (Edge / Chrome / Firefox)
 

@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121113,
+  "config_version": 2026121114,
   "app_release": {
-    "version": "3.3.1",
-    "sha256": "F7C28EFFBDCF43625EB8C1292E003EEF9A1E2B20B3C861AD8CEA68EB20344A49",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.1/VBSP_SmartTools.exe",
-    "notes": "Hỗ trợ chọn cài đặt riêng lẻ Extension eOffice cho từng trình duyệt Edge, Chrome hoặc Firefox\nNâng cấp tương thích Mozilla Firefox 121+ (tự cài vĩnh viễn khi có gói ký số hoặc nạp thử nhanh)\nTự phát hiện trình duyệt đang cài trên máy, không cài ồ ạt vào mọi trình duyệt"
+    "version": "3.3.2",
+    "sha256": "1413A7317996E2A1FCE74F58CA04F56787031400D1C95E46253F6889D54911E0",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.2/VBSP_SmartTools.exe",
+    "notes": "Tích hợp sẵn gói Extension eOffice đã ký số chính thức Mozilla cho Firefox\nBấm Cài Firefox để cài đặt tự động vĩnh viễn 1-Click 100% Offline, không bị mất khi đóng trình duyệt\nGiữ nguyên tùy chọn cài đặt riêng lẻ cho từng trình duyệt Edge, Chrome và Firefox"
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "bf009fb1f8dd73d5f3002801c34ee6ef8b77c8a8ce1a9eeeff0ba6ebc32d854b7401adde658ab38e8da062ff55afa999cb0cb9600c22bdbe4ae0cebacd398a0b"
+  "signature": "0eb7ec96c128a917c41c6c7035639d192d219ba7afb753e40b173c8a1547652b41c0a2e57f7ee6e9e804a3482a332ba38b12bcdbbaf2aa296cc9e6f360ab4f02"
 }
