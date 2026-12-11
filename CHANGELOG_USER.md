@@ -1,3 +1,13 @@
+## Phiên bản v3.3.1 - Ngày 11/12/2026
+### Hỗ Trợ Cài Đặt Riêng Lẻ Extension eOffice Cho Từng Trình Duyệt (Edge / Chrome / Firefox)
+
+1. **Chọn cài đặt riêng lẻ theo đúng trình duyệt đang dùng:**
+   * Tự nhận diện **Microsoft Edge**, **Google Chrome** và **Mozilla Firefox** trên máy và cho phép chọn cài riêng từng trình duyệt, không tự động cài tràn lan vào tất cả trình duyệt.
+2. **Mở rộng tương thích Mozilla Firefox:**
+   * Bổ sung cấu hình tương thích chuẩn cho Firefox, hỗ trợ cài tự động vĩnh viễn khi có gói `.xpi` đã ký hoặc mở nhanh trang nạp thử trong 1 lần bấm.
+
+---
+
 ## Phiên bản v3.3.0 - Ngày 11/12/2026
 ### Ra Mắt Phân Hệ Mới "Tiện Ích Mở Rộng" (Word QĐ 4888, Excel VBSP & Extension Lọc Văn Bản eOffice)
 
