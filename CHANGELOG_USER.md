@@ -1,3 +1,11 @@
+## Phiên bản v3.3.5 - Ngày 11/12/2026
+### Tinh Gọn Giao Diện Mạng & Smart HOSTS
+
+1. **Giao diện Mạng & Smart HOSTS gọn gàng, trực quan hơn:**
+   * Ẩn các dòng thông báo thừa, rút gọn nhãn **Dòng lõi**, hiển thị rõ vị trí thư mục lưu trữ bản sao lưu HOSTS và mở rộng khung xem tệp HOSTS cho các đơn vị.
+
+---
+
 ## Phiên bản v3.3.4 - Ngày 11/12/2026
 ### Tối Ưu File HOSTS Gọn Đẹp & Chuẩn Hóa Thông Báo Cập Nhật Theo Từng Chi Nhánh
 

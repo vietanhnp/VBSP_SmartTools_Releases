@@ -3,7 +3,7 @@
 **Trung Tâm Quản Trị, Chuẩn Hóa & Tối Ưu Máy Trạm Dành Cho Cán Bộ VBSP**
 
 > **Tác giả:** Nguyễn Việt Anh — Phòng CNTT, VBSP TP Huế  
-> **Phiên bản:** v3.3.4 | **Ngày cập nhật:** 11/12/2026  
+> **Phiên bản:** v3.3.5 | **Ngày cập nhật:** 11/12/2026  
 > **Liên hệ hỗ trợ:** 0905.103.637
 
 ---

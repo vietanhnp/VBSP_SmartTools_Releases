@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121118,
+  "config_version": 2026121119,
   "app_release": {
-    "version": "3.3.4",
-    "sha256": "B5DAC0C47945CA1AF4071F6DE2B9E8A084431F6B31B83E03F2CAAA9EA1F6DD78",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.4/VBSP_SmartTools.exe",
-    "notes": "Tự động làm gọn file HOSTS, xóa dòng trống thừa (mỗi phân đoạn cách 1 dòng trắng)\nChuẩn hóa thông báo cập nhật theo từng đơn vị trong toàn hệ thống 34 Chi nhánh\nTích hợp đầy đủ Tiện ích Mở rộng 1-Click cho Word, Excel và trình duyệt Edge, Chrome, Firefox",
+    "version": "3.3.5",
+    "sha256": "8FB42DE6F7C48D5F852A788E4AB60095A57C338364AA5A4294C92ADFF22406F0",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.5/VBSP_SmartTools.exe",
+    "notes": "Tinh gọn giao diện Mạng và Smart HOSTS, bỏ các dòng thông báo thừa\nHiển thị rõ vị trí thư mục lưu bản sao lưu HOSTS và mở rộng khung xem tệp HOSTS\nGiữ trọn bộ tính năng Tiện ích Mở rộng 1-Click cho Word, Excel và trình duyệt Edge, Chrome, Firefox",
     "hue_only": false
   },
   "policy": {
@@ -13,5 +13,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "72de2967b9f6c50e436468c0599df487a9e5e96afec1b5e8edb9e85b6bdc48ac1222a429fd7b73d9f4b13a1fc9f27732c117e0b3da8c4d0c7fcd1797c60eeb04"
+  "signature": "a53485e16b1e415957599b3053708723ad535fef5889eaaf4f3ed28be7302d3ed709cab755c0f9334ff72d5111550d9086418d8bef73d515b1e9e5dc86c30e0c"
 }
