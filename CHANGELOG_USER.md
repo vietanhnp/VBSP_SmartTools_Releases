@@ -1,3 +1,13 @@
+## Phiên bản v3.2.9 - Ngày 11/12/2026
+### Hiển Thị Ghi Chú Cập Nhật Ngắn Gọn Có Dấu & Tooltip Đầy Đủ Theo Từng Ý
+
+1. **Ghi chú cập nhật ngắn gọn, dễ hiểu bằng tiếng Việt có dấu:**
+   * Chuẩn hóa nội dung thông báo bản mới ngắn gọn, thân thiện với người sử dụng (dùng **Changelog & HDSD**, không hiện tên tệp kỹ thuật).
+2. **Xem đầy đủ từng ý khi di chuột vào thông báo cập nhật:**
+   * Khi ghi chú dài bị rút gọn (`...`), chỉ cần đưa trỏ chuột vào sẽ hiển thị khung **Tooltip** trình bày rõ ràng từng ý xuống dòng riêng biệt.
+
+---
+
 ## Phiên bản v3.2.8 - Ngày 11/12/2026
 ### Tự Động Tạo Sẵn HDSD & Nhật Ký Cập Nhật Trên Mọi Máy Trạm + Hiển Thị Phân Loại POS (Hội sở / PGD / Ngoại mạng)
 

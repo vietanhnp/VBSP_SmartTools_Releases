@@ -1,10 +1,10 @@
 {
   "config_version": 2026121110,
   "app_release": {
-    "version": "3.2.8",
-    "sha256": "AD123A26B8BF9A3176206BFFBA09749A07B7B3023FC1331B388E3E5241C295CC",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.8/VBSP_SmartTools.exe",
-    "notes": "Dong bo Hybrid 2 tang tu dong cho CHANGELOG_USER.md & HUONG_DAN_SU_DUNG.md (nhung san offline + tu tai ban moi tren GitHub); bo sung nhan dien POS (Hoi so / PGD / Ngoai mang) tai Sidebar trai theo dai IP 34 Chi nhanh VBSP."
+    "version": "3.2.9",
+    "sha256": "F511EB18E7149BCDE5172C8EAD71296D9B412EA2CC26F986B2ADE717693A9A74",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.2.9/VBSP_SmartTools.exe",
+    "notes": "Tự đồng bộ Changelog & HDSD trên mọi máy (Offline & Online)\nHiển thị loại đơn vị POS (Hội sở / PGD / Ngoại mạng) tại thanh bên trái\nNâng cấp ghi chú cập nhật tiếng Việt có dấu & Tooltip ngắt ý từng dòng"
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +12,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "e873e1b9f3ac39197cbb6ef8ea1499b5faf00367ecdaed889d3a25718a2a9ed87e8f46f3bae668027febb43e458c2cd4d5c4e778569bd30df60bd2d4485f5603"
+  "signature": "fe12565ac6a62a875cd34a9332621d7bc5e46520769a75a6424b3875509f290cf2ae86f05178d465f58746cc4edc930805783221ccc8a63f3cc09d478f30d60f"
 }
