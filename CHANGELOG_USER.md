@@ -1,3 +1,13 @@
+## Phiên bản v3.3.4 - Ngày 11/12/2026
+### Tối Ưu File HOSTS Gọn Đẹp & Chuẩn Hóa Thông Báo Cập Nhật Theo Từng Chi Nhánh
+
+1. **Làm gọn file HOSTS tự động:**
+   * Tự động loại bỏ các dòng trống thừa trong file HOSTS, mỗi phân đoạn chỉ cách nhau đúng 1 dòng trắng gọn gàng.
+2. **Chuẩn hóa thông báo cập nhật theo chi nhánh:**
+   * Hiển thị gọn gàng, đúng nội dung áp dụng cho từng đơn vị trong toàn hệ thống 34 Chi nhánh VBSP.
+
+---
+
 ## Phiên bản v3.3.3 - Ngày 11/12/2026
 ### Tối Ưu File HOSTS Gọn Đẹp & Nâng Cấp Tự Động Chuyển Mạng Hue Webapp
 

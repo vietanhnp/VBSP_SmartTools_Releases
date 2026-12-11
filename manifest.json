@@ -1,10 +1,11 @@
 {
-  "config_version": 2026121116,
+  "config_version": 2026121118,
   "app_release": {
-    "version": "3.3.3",
-    "sha256": "734260BF6D472FF7A8C3D2146EB61302BBB03177DF35CED040A222D3C21FEF3B",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.3/VBSP_SmartTools.exe",
-    "notes": "Tự động làm gọn file HOSTS, xóa dòng trống thừa (mỗi phân đoạn chỉ cách 1 dòng trắng)\nChuẩn hóa 2 dòng # VBSP_HUE_AUTO cho Hue Webapp (trong LAN/WAN tự bật IP nội bộ, ngoài Internet tự gỡ dùng DNS công cộng)\nBổ sung lịch tự kiểm tra dự phòng mỗi 10 phút cho tác vụ chuyển mạng Hue Webapp"
+    "version": "3.3.4",
+    "sha256": "B5DAC0C47945CA1AF4071F6DE2B9E8A084431F6B31B83E03F2CAAA9EA1F6DD78",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.4/VBSP_SmartTools.exe",
+    "notes": "Tự động làm gọn file HOSTS, xóa dòng trống thừa (mỗi phân đoạn cách 1 dòng trắng)\nChuẩn hóa thông báo cập nhật theo từng đơn vị trong toàn hệ thống 34 Chi nhánh\nTích hợp đầy đủ Tiện ích Mở rộng 1-Click cho Word, Excel và trình duyệt Edge, Chrome, Firefox",
+    "hue_only": false
   },
   "policy": {
     "max_reset_single_per_month": 6,
@@ -12,5 +13,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "f5887378d7663d0122ddb60619e3c8938b637df1d7afe930a72af1ec58cd9adedd9c7e5dc070f5979cb3097726716046ae1b3a6df6008839566f52222fc1e405"
+  "signature": "72de2967b9f6c50e436468c0599df487a9e5e96afec1b5e8edb9e85b6bdc48ac1222a429fd7b73d9f4b13a1fc9f27732c117e0b3da8c4d0c7fcd1797c60eeb04"
 }
