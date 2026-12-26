@@ -1,3 +1,12 @@
+## Phiên bản v3.3.6 - Ngày 26/12/2026
+### Bổ Sung Chức Năng Quét & Xuất Hồ Sơ Cấu Hình Máy Chi Tiết (1-Click)
+
+1. **Xuất hồ sơ cấu hình máy ngay trên trang Tổng quan Hệ thống:**
+   * Bấm nút **`Xuất hồ sơ máy (.md)`** ở góc phải để quét đầy đủ thông tin máy (Tên máy, Tài khoản, Windows & bản quyền, Model/Serial, CPU, RAM từng thanh, Ổ cứng & phân vùng, Microsoft Office, mạng LAN/Wi-Fi, Máy in) và tự động lưu gọn vào thư mục con **`HoSoMay\`** cùng cấp với ứng dụng.
+   * Có sẵn nút **`HoSoMay`** mở nhanh thư mục chứa toàn bộ hồ sơ đã quét.
+
+---
+
 ## Phiên bản v3.3.5 - Ngày 11/12/2026
 ### Tinh Gọn Giao Diện Mạng & Smart HOSTS
 

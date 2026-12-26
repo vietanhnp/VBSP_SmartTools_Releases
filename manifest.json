@@ -1,10 +1,10 @@
 {
-  "config_version": 2026121119,
+  "config_version": 2026122622,
   "app_release": {
-    "version": "3.3.5",
-    "sha256": "8FB42DE6F7C48D5F852A788E4AB60095A57C338364AA5A4294C92ADFF22406F0",
-    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.5/VBSP_SmartTools.exe",
-    "notes": "Tinh gọn giao diện Mạng và Smart HOSTS, bỏ các dòng thông báo thừa\nHiển thị rõ vị trí thư mục lưu bản sao lưu HOSTS và mở rộng khung xem tệp HOSTS\nGiữ trọn bộ tính năng Tiện ích Mở rộng 1-Click cho Word, Excel và trình duyệt Edge, Chrome, Firefox",
+    "version": "3.3.6",
+    "sha256": "78B805F9F49BB288F26E718F6B71AAF9B369F7BAE0101E194B54895BA1664A09",
+    "download_url": "https://github.com/vietanhnp/VBSP_SmartTools_Releases/releases/download/v3.3.6/VBSP_SmartTools.exe",
+    "notes": "Bổ sung nút Xuất hồ sơ máy (.md) ngay trên trang Tổng quan Hệ thống (lưu gọn trong thư mục HoSoMay\\ cùng cấp ứng dụng)\nQuét đầy đủ cấu hình phần cứng (CPU, RAM từng thanh, SSD/HDD), Windows, Microsoft Office, mạng LAN/Wi-Fi và máy in\nBổ sung nút mở nhanh thư mục HoSoMay\\ và tệp Quet_CauHinh_May.bat chạy độc lập trên mọi máy tính",
     "hue_only": false
   },
   "policy": {
@@ -13,5 +13,5 @@
     "recommended_expiry": "2027-06-30",
     "otp_bonus_credits": 0
   },
-  "signature": "a53485e16b1e415957599b3053708723ad535fef5889eaaf4f3ed28be7302d3ed709cab755c0f9334ff72d5111550d9086418d8bef73d515b1e9e5dc86c30e0c"
+  "signature": "c5a9dfbd02c228a7fcbf6c17eb2b1622e800152a1bdfe1feec378bce8683dad4197afa4bf7168d72d0d8453e39526b626698e08dfc8d6cc72c3cc20a23e5bb0e"
 }
